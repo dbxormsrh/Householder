@@ -1,0 +1,58 @@
+altair @ file:///home/task_176700170755420/croot/altair_1767001768442/work
+attrs @ file:///home/task_176235654574774/conda-bld/attrs_1762356877632/work
+blinker @ file:///home/task_176433217861443/conda-bld/blinker_1764332191472/work
+Bottleneck @ file:///home/task_176193795131750/conda-bld/bottleneck_1761937999296/work
+brotlicffi @ file:///home/task_176496126124857/conda-bld/brotlicffi_1764961326114/work
+cachetools @ file:///home/task_176486736840363/conda-bld/cachetools_1764867381169/work
+certifi @ file:///home/task_176313455153976/conda-bld/certifi_1763135329031/work/certifi
+cffi @ file:///home/task_176183214835616/conda-bld/cffi_1761832774688/work
+charset-normalizer @ file:///home/task_176174481524083/conda-bld/charset-normalizer_1761744828711/work
+click @ file:///home/task_176433224228540/conda-bld/click_1764332256338/work
+contourpy @ file:///home/task_176364358039429/conda-bld/contourpy_1763643922278/work
+cycler @ file:///home/task_176606792703097/croot/cycler_1766067949602/work
+fonttools @ file:///home/task_176544511060885/conda-bld/fonttools_1765445132369/work
+gitdb @ file:///croot/gitdb_1753362118172/work
+GitPython @ file:///home/task_176129101854391/conda-bld/gitpython_1761291257271/work
+idna @ file:///home/task_176191175488988/conda-bld/idna_1761911981595/work
+Jinja2 @ file:///croot/jinja2_1741710844255/work
+jsonschema @ file:///home/task_176245920416206/conda-bld/jsonschema_1762459251626/work
+jsonschema-specifications @ file:///home/task_176278841750969/conda-bld/jsonschema-specifications_1762788431586/work
+kiwisolver @ file:///home/task_176415904289632/conda-bld/kiwisolver_1764159297891/work
+MarkupSafe @ file:///croot/markupsafe_1738584038848/work
+matplotlib==3.10.7
+mkl-service==2.5.2
+mkl_fft @ file:///home/task_176159249290440/conda-bld/mkl_fft_1761592897595/work
+mkl_random @ file:///home/task_176159294306005/conda-bld/mkl_random_1761592958759/work
+narwhals @ file:///home/task_176000322806197/conda-bld/narwhals_1760003496182/work
+numexpr @ file:///home/task_176216555892389/conda-bld/numexpr_1762165570527/work
+numpy @ file:///home/task_176397996305634/conda-bld/numpy_and_numpy_base_1763980680623/work/dist/numpy-2.3.5-cp313-cp313-linux_x86_64.whl#sha256=78c581a960868ba31a535f8c54fa0be861dd2d9db1419e7218ace9db5377e772
+packaging @ file:///home/task_176104878999627/conda-bld/packaging_1761049078606/work
+pandas @ file:///home/task_176233227716934/conda-bld/pandas_1762332316855/work/dist/pandas-2.3.3-cp313-cp313-linux_x86_64.whl#sha256=2a8cd490d33d9b52e76e907647165bb2d5ad29518cda829f64278dfa3b83e952
+pillow @ file:///home/task_176252756300243/conda-bld/pillow_1762528238732/work
+plotly @ file:///home/task_176425467319635/conda-bld/plotly_1764254686754/work
+protobuf @ file:///home/task_176313665793305/conda-bld/protobuf_1763136939794/work/bazel-bin/python/dist/protobuf-6.33.0-cp313-abi3-linux_x86_64.whl#sha256=df920004a7ee7cf6730b11d3da4ae1bafc7a3cb31cc3a33b16fc4d86e05ef354
+pyarrow @ file:///home/task_176493936900372/conda-bld/pyarrow_1764939450121/work/python
+pycparser @ file:///home/task_175749564936714/conda-bld/pycparser_1757496040682/work
+pyparsing @ file:///home/task_176397383618695/conda-bld/pyparsing_1763973847947/work
+PyQt6==6.9.1
+PyQt6_sip @ file:///home/task_175751009430255/conda-bld/pyqt-split_1757511023908/work/pyqt_sip
+PySocks @ file:///home/task_176175235884818/conda-bld/pysocks_1761753009495/work
+python-dateutil @ file:///work/perseverance-python-buildout/croot/python-dateutil_1728385355105/work
+pytz @ file:///croot/pytz_1752135852232/work
+PyYAML @ file:///home/task_176346502559590/conda-bld/pyyaml_1763465495783/work
+referencing @ file:///home/task_176253675522630/conda-bld/referencing_1762536886983/work
+requests @ file:///home/task_176235918788486/conda-bld/requests_1762359591632/work
+rpds-py @ file:///home/task_176236646545013/conda-bld/rpds-py_1762366482549/work
+setuptools==80.9.0
+sip @ file:///croot/sip_1756223371714/work
+six @ file:///croot/six_1744271502820/work
+smmap @ file:///tmp/build/80754af9/smmap_1611694433573/work
+streamlit @ file:///home/task_176605033905413/croot/streamlit-split_1766050427271/work/streamlit
+tenacity @ file:///home/task_176037565462733/conda-bld/tenacity_1760375669253/work
+toml @ file:///tmp/build/80754af9/toml_1616166611790/work
+tornado @ file:///home/task_176599249685223/croot/tornado_1765992686091/work
+typing_extensions @ file:///croot/typing_extensions_1756280817316/work
+tzdata @ file:///croot/python-tzdata_1746123641790/work
+urllib3 @ file:///home/task_176539908095521/conda-bld/urllib3_1765399198587/work
+watchdog @ file:///home/task_175977589144314/conda-bld/watchdog_1759775944847/work
+wheel==0.45.1

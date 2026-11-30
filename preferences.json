@@ -1,0 +1,11 @@
+{
+    "stats_start_date": "2025-12-28",
+    "stats_end_date": "2026-01-27",
+    "stats_agg_type": "일별",
+    "stats_use_log": true,
+    "stats_dot_size": 12,
+    "s_date": "2026-01-01",
+    "agg": "월별",
+    "e_date": "2026-01-31",
+    "log": true
+}
